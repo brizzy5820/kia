@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowledge to Income Accelerator (KIA)</title>
+<meta name="description" content="Turn the knowledge you already have into daily income — the exact system Coach Gift used to go from struggling to earning online with just a smartphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<style>
+  :root{
+    --white:#ffffff;
+    --bg:#fffcf6;
+    --ink:#241d13;
+    --muted:#6e6353;
+    --muted-2:#93897a;
+    --gold-900:#4a3813;
+    --gold-800:#6b5119;
+    --gold-700:#8a6a22;
+    --gold-600:#af8a34;
+    --gold-500:#c8a44e;
+    --gold-100:#faf3e2;
+    --gold-200:#f1e3c4;
+    --line:#ece2cc;
+    --cream:#fffaf0;
+    --shadow: 0 18px 46px -22px rgba(74,56,19,0.22);
+    --radius: 18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  ::selection{background:var(--gold-500);color:#fff;}
+
+  .eyebrow{
+    font-size:12.5px;
+    letter-spacing:.13em;
+    text-transform:uppercase;
+    color:var(--gold-700);
+    font-weight:700;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .eyebrow::before{content:'';width:20px;height:1px;background:var(--gold-600);display:inline-block;}
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    line-height:1.14;
+    letter-spacing:-0.01em;
+    color:var(--gold-900);
+  }
+
+  .wrap{max-width:900px;margin:0 auto;padding:0 26px;}
+  .wrap-wide{max-width:1080px;margin:0 auto;padding:0 26px;}
+
+  section{position:relative;padding:88px 0;}
+  @media(max-width:720px){section{padding:60px 0;}}
+
+  p.body-text{
+    font-size:17px;
+    line-height:1.8;
+    color:var(--muted);
+    margin-bottom:16px;
+    max-width:640px;
+  }
+  p.body-text:last-child{margin-bottom:0;}
+
+  .pull{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:21px;
+    color:var(--gold-800);
+    line-height:1.5;
+    margin:26px 0;
+    max-width:600px;
+  }
+
+  /* ---------- gentle reveal (no translate flourish, just calm fade) ---------- */
+  .reveal{opacity:0;transform:translateY(10px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ================= NAV ================= */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:transparent;
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease;
+  }
+  header.scrolled{border-bottom-color:var(--line);}
+  nav{max-width:1080px;margin:0 auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;}
+  .logo{font-family:'Fraunces',serif;font-weight:600;font-size:20px;color:var(--gold-900);display:flex;align-items:center;gap:8px;}
+  .logo .mark{width:9px;height:9px;border-radius:50%;background:var(--gold-600);}
+  .nav-links{display:flex;gap:30px;align-items:center;font-size:14px;font-weight:600;color:var(--muted);}
+  .nav-links a:hover{color:var(--gold-700);}
+  .nav-cta{background:var(--gold-800);color:#fff!important;padding:10px 20px;border-radius:100px;font-size:13px;font-weight:700;transition:background .2s ease;}
+  .nav-cta:hover{background:var(--gold-700);}
+  .nav-toggle{display:none;background:none;border:none;color:var(--gold-900);}
+  @media(max-width:800px){
+    .nav-links{position:fixed;top:60px;left:0;right:0;background:var(--white);flex-direction:column;padding:20px 26px 26px;gap:18px;border-bottom:1px solid var(--line);transform:translateY(-140%);transition:transform .3s ease;}
+    .nav-links.open{transform:translateY(0);}
+    .nav-toggle{display:block;}
+  }
+
+  /* ================= BUTTON ================= */
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--gold-700);
+    color:#fff;
+    padding:16px 30px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:15px;
+    border:none;cursor:pointer;
+    transition:background .2s ease, box-shadow .2s ease;
+    box-shadow:0 10px 26px -12px rgba(107,81,25,.45);
+  }
+  .btn:hover{background:var(--gold-800);}
+  .btn svg{width:16px;height:16px;}
+  .btn-block{width:100%;justify-content:center;}
+  .btn-wrap{margin-top:26px;text-align:center;}
+  .btn-wrap .note{display:block;margin-top:12px;font-size:12.5px;color:var(--muted-2);}
+
+  /* ================= HERO ================= */
+ .hero{
+    position:relative;
+    overflow:hidden;
+    padding:160px 0 60px;
+    isolation:isolate;
+    background:#FCFBF8;
+}
+
+/* Background image */
+.hero-bg{
+    position:absolute;
+    inset:0;
+
+    background:
+        linear-gradient(
+            rgba(243, 240, 240, 0.82),
+            rgba(244, 244, 244, 0.846)
+        ),
+        url("https://images.unsplash.com/photo-1671058560404-48c77d523675?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTZ8fGZpbmFuY2UlMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    z-index:-2;
+}
+
+/* Soft glow */
+.hero::before{
+    content:"";
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    top:-250px;
+    right:-180px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(198,165,84,.14) 0%,
+        rgba(198,165,84,.05) 45%,
+        transparent 75%
+    );
+
+    filter:blur(30px);
+
+    z-index:-1;
+}
+
+/* Left glow */
+.hero::after{
+    content:"";
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    bottom:-180px;
+    left:-160px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(212,185,111,.10) 0%,
+        transparent 75%
+    );
+
+    filter:blur(40px);
+
+    z-index:-1;
+}
+
+.hero .wrap{
+    position:relative;
+    max-width:760px;
+}
+
+.hero h1{
+    font-size:clamp(32px,4.5vw,48px);
+    line-height:1.12;
+    margin:16px 0 24px;
+}
+
+.hero p.body-text{
+    font-size:18px;
+    line-height:1.75;
+    color:#555;
+}
+  /* ================= VIDEO PLACEHOLDER ================= */
+  .video-block{
+    max-width:760px;margin:0 auto;
+    aspect-ratio:16/9;
+    border-radius:20px;
+    background:linear-gradient(155deg, var(--gold-100), var(--white) 60%);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+    box-shadow:var(--shadow);
+  }
+  .video-block .play-btn{
+    width:64px;height:64px;border-radius:50%;
+    background:var(--gold-700);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    transition:background .2s ease;
+  }
+  .video-block .play-btn svg{width:24px;height:24px;margin-left:3px;}
+  .video-block:hover .play-btn{background:var(--gold-800);}
+  .video-block .v-label{
+    position:absolute;bottom:18px;left:0;right:0;text-align:center;
+    font-size:13px;color:var(--muted-2);font-weight:600;
+  }
+  .video-wrap{margin:36px 0 6px;}
+
+  /* ================= AGITATION SECTION ================= */
+  .agitate{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .agitate .head{max-width:640px;margin:0 auto 34px;text-align:center;}
+  .agitate .head h2{font-size:clamp(26px,4vw,34px);margin-top:14px;}
+  .q-list{max-width:600px;margin:0 auto;}
+  .q-list p{
+    font-size:17px;color:var(--ink);
+    padding:14px 0 14px 20px;
+    border-left:2px solid var(--gold-300, #ddc178);
+    margin-bottom:10px;
+    line-height:1.6;
+  }
+  .agitate .close-line{
+    text-align:center;
+    font-family:'Fraunces',serif;font-style:italic;
+    font-size:20px;color:var(--gold-800);
+    margin-top:30px;max-width:520px;margin-left:auto;margin-right:auto;
+  }
+
+  /* ================= ABOUT INTRO / BEFORE-AFTER ================= */
+  .about-intro{text-align:center;}
+  .about-intro .wrap{max-width:620px;}
+  .about-intro h2{font-size:clamp(26px,4vw,34px);margin:14px 0 16px;}
+
+  .ba-row{
+    display:flex;align-items:center;justify-content:center;gap:34px;
+    margin-top:44px;flex-wrap:nowrap;
+  }
+  .ba-item{text-align:center;flex-shrink:0;}
+  .ba-photo{
+    width:180px;height:180px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid var(--gold-200);
+    box-shadow:var(--shadow);
+  }
+  .ba-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;}
+  .ba-item span{
+    display:block;margin-top:14px;
+    font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted-2);font-weight:700;
+  }
+  .ba-arrow{color:var(--gold-500);flex-shrink:0;}
+  .ba-arrow svg{width:22px;height:22px;display:block;}
+  @media(max-width:560px){
+    .ba-row{gap:14px;}
+    .ba-photo{width:110px;height:110px;border-width:2px;}
+  }
+  @media(max-width:380px){
+    .ba-row{gap:8px;}
+    .ba-photo{width:92px;height:92px;}
+  }
+
+  /* ================= STORY ================= */
+  .story{background:var(--bg);}
+  .story .wrap{max-width:660px;}
+  .story h2{font-size:clamp(26px,4vw,36px);margin-bottom:26px;}
+
+  /* proof image pair */
+  .proof-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:18px;
+    max-width:660px;margin:34px 0;
+  }
+  @media(max-width:560px){.proof-row{grid-template-columns:1fr;}}
+  .proof-item{
+    border-radius:16px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);
+  }
+  .proof-item img{width:100%;display:block;}
+
+  /* ================= MODEL EXPLAIN ================= */
+  .model{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .model .wrap{max-width:660px;}
+  .model h2{font-size:clamp(26px,4vw,34px);margin-bottom:20px;}
+  .skill-examples{
+    display:grid;grid-template-columns:1fr 1fr;gap:12px;
+    margin:26px 0;
+  }
+  @media(max-width:560px){.skill-examples{grid-template-columns:1fr;}}
+  .skill-examples li{
+    display:flex;align-items:center;gap:10px;
+    font-size:14.5px;color:var(--ink);font-weight:600;
+    background:var(--gold-100);
+    border:1px solid var(--gold-200);
+    padding:12px 14px;border-radius:11px;
+  }
+  .skill-examples li svg{width:16px;height:16px;color:var(--gold-700);flex-shrink:0;}
+
+  /* ================= TESTIMONIAL GRID (simple) ================= */
+  .t-section .wrap{max-width:900px;}
+  .t-head{text-align:center;max-width:560px;margin:0 auto 40px;}
+  .t-head h2{font-size:clamp(26px,4vw,34px);margin-top:14px;}
+  .t-grid{
+    display:grid;grid-template-columns:repeat(3, 1fr);gap:16px;
+  }
+  @media(max-width:760px){.t-grid{grid-template-columns:1fr 1fr;gap:12px;}}
+  .t-item{
+    border-radius:14px;overflow:hidden;border:1px solid var(--line);
+    cursor:zoom-in;background:var(--gold-100);
+    aspect-ratio:3/4;
+    transition:box-shadow .25s ease, transform .25s ease;
+  }
+  .t-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .t-item img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center;}
+
+  /* ================= ACHIEVEMENT ================= */
+  .achieve{background:var(--gold-100);border-top:1px solid var(--gold-200);border-bottom:1px solid var(--gold-200);}
+  .achieve .wrap{display:grid;grid-template-columns:0.85fr 1.15fr;gap:50px;align-items:center;max-width:900px;}
+  @media(max-width:760px){.achieve .wrap{grid-template-columns:1fr;gap:30px;}}
+  .achieve-photo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+  .achieve-photo img{width:100%;display:block;}
+  .achieve-copy h2{font-size:clamp(24px,4vw,30px);margin-bottom:14px;}
+
+  /* ================= FREE COMMUNITY ================= */
+
+  .free .wrap{max-width:660px;text-align:center;}
+  .free h2{font-size:clamp(26px,4vw,34px);margin:14px 0 18px;}
+  .criteria-card{
+    margin:34px auto 0;
+    max-width:420px;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:30px 26px;
+    box-shadow:var(--shadow);
+  }
+  .criteria-card img{border-radius:12px;margin-bottom:18px;border:1px solid var(--line);}
+  .criteria-card .req{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    font-weight:700;color:var(--gold-800);font-size:15px;
+  }
+  .criteria-card .req svg{width:18px;height:18px;color:var(--gold-600);}
+
+  /* ================= WHO FOR ================= */
+  .who{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .who .wrap{max-width:700px;}
+  .who h2{font-size:clamp(26px,4vw,34px);text-align:center;margin-bottom:34px;}
+  .who-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:34px;}
+  @media(max-width:560px){.who-grid{grid-template-columns:1fr;}}
+  .who-grid li{
+    display:flex;align-items:center;gap:12px;
+    padding:14px 16px;border-radius:12px;background:var(--gold-100);
+    font-weight:600;font-size:14.5px;
+  }
+  .who-grid li svg{width:18px;height:18px;color:var(--gold-700);flex-shrink:0;}
+
+  .req-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px;}
+  .req-pill{
+    display:flex;align-items:center;gap:8px;
+    padding:10px 18px;border-radius:100px;
+    border:1px solid var(--gold-200);
+    font-size:13.5px;font-weight:700;color:var(--gold-800);
+  }
+  .req-pill svg{width:15px;height:15px;color:var(--gold-600);}
+
+  /* ================= CURRICULUM ================= */
+  .curriculum{background:var(--bg);}
+  .curriculum .head{max-width:600px;margin:0 auto 50px;text-align:center;}
+  .curriculum .head h2{font-size:clamp(26px,4vw,36px);margin-top:14px;}
+
+  .module-row{
+    display:grid;grid-template-columns:280px 1fr;gap:44px;align-items:center;
+    padding:40px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .module-row:last-child{border-bottom:none;}
+  @media(max-width:760px){
+.module-row{display: grid; grid-template-columns: 200px; gap:12px;}}
+
+  .module-visual{
+    aspect-ratio:4/3;
+    border-radius:18px;
+    background:linear-gradient(160deg, var(--gold-100), var(--cream));
+    border:1px solid var(--gold-200);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .module-visual .num{
+    position:absolute;top:14px;left:18px;
+    font-family:'Fraunces',serif;font-size:15px;font-weight:600;
+    color:var(--gold-500);
+  }
+  .module-visual .ic-circle{
+    width:56px;height:56px;border-radius:50%;
+    background:var(--white);border:1px solid var(--gold-200);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 20px -10px rgba(107,81,25,.3);
+  }
+  .module-visual .ic-circle svg{width:24px;height:24px;color:var(--gold-700);}
+  .module-visual .m-label{
+    margin-top:14px;font-size:12px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--gold-800);
+    text-align:center;padding:0 16px;
+  }
+
+  .module-copy .m-eyebrow{font-size:12.5px;font-weight:700;color:var(--gold-600);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;display:block;}
+  .module-copy h3{font-size:22px;margin-bottom:12px;}
+  .module-copy p{font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:12px;}
+  .module-copy ul{display:grid;gap:8px;}
+  .module-copy ul li{
+    display:flex;align-items:flex-start;gap:9px;
+    font-size:14.5px;color:var(--ink);
+  }
+  .module-copy ul li svg{width:15px;height:15px;color:var(--gold-600);margin-top:3px;flex-shrink:0;}
+
+  /* ================= BONUSES ================= */
+  .bonuses{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .bonuses .head{max-width:600px;margin:0 auto 44px;text-align:center;}
+  .bonuses .head h2{font-size:clamp(26px,4vw,36px);margin-top:14px;}
+  .bonuses .head .worth{
+    display:inline-block;margin-top:14px;
+    background:var(--gold-800);color:#fff;
+    padding:8px 18px;border-radius:100px;
+    font-size:13px;font-weight:700;
+  }
+  .bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  @media(max-width:700px){.bonus-grid{grid-template-columns:1fr;}}
+  .bonus-card{
+    background:var(--gold-100);
+    border:1px solid var(--gold-200);
+    border-radius:16px;
+    padding:26px 24px;
+  }
+  .bonus-card .ic{
+    width:40px;height:40px;border-radius:11px;
+    background:var(--white);border:1px solid var(--gold-200);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:14px;
+  }
+  .bonus-card .ic svg{width:19px;height:19px;color:var(--gold-700);}
+  .bonus-card h3{font-size:16.5px;margin-bottom:8px;color:var(--gold-900);}
+  .bonus-card p{font-size:13.5px;color:var(--muted);line-height:1.65;}
+  .bonus-card ul{margin-top:8px;display:grid;gap:5px;}
+  .bonus-card ul li{font-size:13.5px;color:var(--muted);display:flex;gap:7px;align-items:flex-start;}
+  .bonus-card ul li svg{width:13px;height:13px;color:var(--gold-600);margin-top:3px;flex-shrink:0;}
+
+  /* ================= WHY DIFFERENT ================= */
+  .different .wrap{max-width:600px;text-align:center;}
+  .different h2{font-size:clamp(24px,4vw,32px);margin:14px 0 26px;}
+  .diff-list{text-align:left;display:grid;gap:12px;max-width:440px;margin:0 auto;}
+  .diff-list li{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;}
+  .diff-list li svg{width:17px;height:17px;color:var(--gold-600);flex-shrink:0;}
+  .different .tag{
+    margin-top:26px;font-family:'Fraunces',serif;font-style:italic;
+    color:var(--gold-800);font-size:18px;
+  }
+
+  /* ================= PRICING PERSUASION ================= */
+  .pricing{background:var(--gold-100);border-top:1px solid var(--gold-200);border-bottom:1px solid var(--gold-200);}
+  .pricing .wrap{max-width:640px;}
+  .pricing h2{font-size:clamp(26px,4vw,34px);text-align:center;margin-bottom:10px;}
+  .pricing .head-p{text-align:center;max-width:560px;margin:0 auto 36px;color:var(--muted);font-size:15.5px;}
+
+  .price-ladder{
+    max-width:340px;margin:36px auto 8px;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:26px 28px;
+    box-shadow:var(--shadow);
+  }
+  .price-ladder .row{
+    display:flex;align-items:baseline;justify-content:space-between;
+    padding:9px 0;
+    font-size:15px;color:var(--muted-2);
+  }
+  .price-ladder .row s{color:var(--muted-2);}
+  .price-ladder .row.final{
+    margin-top:10px;padding-top:16px;border-top:1px dashed var(--gold-200);
+    align-items:center;
+  }
+  .price-ladder .row.final .label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-700);}
+  .price-ladder .row.final .amount{
+    font-family:'Fraunces',serif;font-size:34px;font-weight:600;color:var(--gold-900);
+  }
+  .price-ladder .row.final .amount span{font-size:16px;vertical-align:top;margin-right:2px;}
+
+  .pricing .btn-wrap{margin-top:32px;}
+
+  /* ================= WHY CHEAP ================= */
+  .why-cheap .wrap{max-width:620px;}
+  .why-cheap h2{font-size:clamp(24px,4vw,30px);margin-bottom:18px;text-align:center;}
+
+  /* ================= DECISION ================= */
+  .decision{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .decision .wrap{max-width:760px;}
+  .decision h2{font-size:clamp(26px,4vw,32px);text-align:center;margin-bottom:36px;}
+  .decision-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  @media(max-width:640px){.decision-grid{grid-template-columns:1fr;}}
+  .decision-card{border-radius:16px;padding:28px 26px;border:1px solid var(--line);}
+  .decision-card.stay{background:var(--bg);}
+  .decision-card.go{background:var(--gold-100);border-color:var(--gold-200);}
+  .decision-card h3{font-size:16px;margin-bottom:16px;color:var(--gold-900);}
+  .decision-card ul{display:grid;gap:11px;}
+  .decision-card li{display:flex;align-items:flex-start;gap:9px;font-size:14.5px;color:var(--muted);line-height:1.5;}
+  .decision-card.go li{color:var(--ink);}
+  .decision-card li svg{width:15px;height:15px;margin-top:2px;flex-shrink:0;}
+  .decision-card.stay li svg{color:var(--muted-2);}
+  .decision-card.go li svg{color:var(--gold-600);}
+
+  /* ================= FINAL TESTIMONIALS ================= */
+  .final-t{background:var(--bg);}
+  .final-t .head{text-align:center;max-width:560px;margin:0 auto 40px;}
+  .final-t .head h2{font-size:clamp(26px,4vw,34px);margin-top:14px;}
+  .quote-card{
+    max-width:560px;margin:0 auto 40px;
+    text-align:center;
+    padding:30px 26px;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:16px;
+  }
+  .quote-card p{font-family:'Fraunces',serif;font-style:italic;font-size:19px;color:var(--gold-800);line-height:1.6;}
+  .quote-card span{display:block;margin-top:14px;font-size:13px;font-weight:700;color:var(--muted-2);}
+
+  /* ================= FINAL CTA ================= */
+  .final-cta{background:var(--gold-900);color:#fff;text-align:center;}
+  .final-cta .wrap{max-width:600px;}
+  .final-cta .eyebrow{color:var(--gold-400,#e3c777);}
+  .final-cta .eyebrow::before{background:var(--gold-400,#e3c777);}
+  .final-cta h2{color:#fff;font-size:clamp(28px,4.5vw,38px);margin:16px 0 16px;}
+  .final-cta p{color:#e8d8b3;font-size:16px;line-height:1.7;margin-bottom:8px;max-width:520px;margin-left:auto;margin-right:auto;}
+  .final-cta .btn{background:#fff;color:var(--gold-900);box-shadow:none;}
+  .final-cta .btn:hover{background:var(--gold-100);}
+  .final-cta .btn-wrap{margin-top:30px;}
+  .final-cta .btn-wrap .note{color:#c7b686;}
+
+  /* ================= FOOTER ================= */
+  footer{padding:36px 0 28px;text-align:center;color:var(--muted-2);font-size:13px;}
+  footer .logo{justify-content:center;margin-bottom:12px;}
+  footer p{max-width:520px;margin:0 auto 6px;line-height:1.6;}
+  .module-row{
+    display:grid;
+    grid-template-columns:280px minmax(0,1fr);
+    gap:44px;
+    align-items:center;
+    padding:40px 0;
+    border-bottom:1px solid var(--line);
+}
+
+.module-row:last-child{
+    border-bottom:none;
+}
+
+.module-visual{
+    width:100%;
+    aspect-ratio:4/3;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+    background:#f5f5f5;
+}
+
+.module-img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+}
+
+.module-visual .num{
+    position:absolute;
+    top:14px;
+    left:18px;
+    z-index:2;
+
+    font-family:'Fraunces',serif;
+    font-size:15px;
+    font-weight:600;
+    color:#fff;
+
+    background:rgba(0,0,0,.45);
+    padding:6px 10px;
+    border-radius:999px;
+}
+
+/* Tablet */
+@media (max-width:900px){
+
+    .module-row{
+        grid-template-columns:220px minmax(0,1fr);
+        gap:24px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width:760px){
+
+    .module-row{
+        grid-template-columns:1fr;
+        gap:18px;
+        align-items:start;
+    }
+
+    .module-visual{
+        width:100%;
+        max-width:100%;
+        aspect-ratio:16/9;
+    }
+
+    .module-copy{
+        width:100%;
+    }
+
+}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav>
+    <a href="#top" class="logo"><span class="mark"></span>KIA</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#bonuses">Bonuses</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#pricing" class="nav-cta">Get Access</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i data-lucide="menu"></i></button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+      <div class="hero-bg"></div>
+    <div class="wrap reveal in">
+      <span class="eyebrow">KNOWLEDGE TO INCOME ACCELERATOR</span>
+      <h1 style="margin-top:16px;">What if the knowledge you already have could become the income you've been praying for?</h1>
+      <p class="body-text" style="margin:0 auto 8px;">In the next 21 days, I'll be showing you the exact business model that helped me go from struggling to earning online using nothing but my smartphone and the internet.</p>
+      <p class="body-text" style="margin:0 auto;">Just a simple skill-based business model that ordinary people can start from anywhere.</p>
+
+      <div class="video-wrap reveal">
+        <div class="video-block">
+          <span class="play-btn"><i data-lucide="play"></i></span>
+          <span class="v-label">Watch: The 21-day model, explained</span>
+        </div>
+      </div>
+
+      <div class="btn-wrap reveal">
+        <a href="#pricing" class="btn">Show me the system <i data-lucide="arrow-right"></i></a>
+        <span class="note">Takes less than 2 minutes to get started</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGITATION -->
+  <section class="agitate">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">DEAR FUTURE SUCCESS STORY</span>
+        <h2>Can I ask you something?</h2>
+      </div>
+      <div class="q-list reveal">
+        <p>Are you tired of watching other people make money online while you're still searching for "the next opportunity"?</p>
+        <p>Have you spent money learning different skills, only to end up confused, overwhelmed, or with nothing to show for it?</p>
+        <p>Have you ever stayed awake at night wondering… "When will my own life finally change?"</p>
+        <p>Do you dream of waking up every morning to credit alerts instead of worrying about how you'll survive the day?</p>
+        <p>Are you tired of depending on one source of income, borrowing money, or waiting for salary before you can breathe?</p>
+        <p>Have people ever made you feel like you'll never amount to anything?</p>
+      </div>
+      <p class="close-line reveal">If you answered yes to even one of these questions — imagine having a proven system that lets you make daily income, right when you need it most.</p>
+
+      <div class="video-wrap reveal">
+        <div class="video-block">
+          <span class="play-btn"><i data-lucide="play"></i></span>
+          <span class="v-label">Watch: Why most people stay stuck</span>
+        </div>
+      </div>
+
+      <div class="btn-wrap reveal">
+        <a href="#pricing" class="btn">I'm ready for this <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT INTRO -->
+  <section class="about-intro">
+    <div class="wrap reveal">
+      <span class="eyebrow">BEFORE YOU DECIDE</span>
+      <h2>I want you to know who I am.</h2>
+      <p class="body-text" style="margin:16px auto 0;">Because a few years ago… I wasn't the "Coach Gift" people know today. I was simply a young girl trying to survive.</p>
+
+      <div class="ba-row">
+        <div class="ba-item">
+          <div class="ba-photo"><img src="assets/aboutI.jpg" alt="Coach Gift — before"></div>
+          <span>Before</span>
+        </div>
+        <span class="ba-arrow"><i data-lucide="arrow-right"></i></span>
+        <div class="ba-item">
+          <div class="ba-photo"><img src="assets/aboutII.jpg" alt="Coach Gift — today"></div>
+          <span>Today</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MY STORY -->
+  <section class="story">
+    <div class="wrap">
+      <span class="eyebrow reveal">MY STORY</span>
+      <h2 class="reveal" style="margin-top:14px;">It began with pain, not success.</h2>
+
+      <div class="reveal">
+        <p class="body-text">My name is Okorougo Gift, and my story didn't begin with success. It began with pain.</p>
+        <p class="body-text">Growing up wasn't easy. There were constant fights at home. When I was 15 years old, my mum left my dad. Around that same period, my dad became seriously ill. Life changed overnight.</p>
+        <p class="body-text">Instead of worrying about ordinary teenage things, I was worried about how I would survive. From SS3, I had already started taking responsibility for myself. I worked as a sales girl. I struggled. Sometimes I became sick from the stress. There were days I questioned whether life would ever get better.</p>
+        <p class="pull">People looked down on us because we were girls. Many believed nothing good could ever come out of us. But I refused to believe that my background would decide my future.</p>
+        <p class="body-text">So I began searching for opportunities online. I tried almost everything. I filled surveys. I signed up on different websites. I learned ghostwriting. I explored different online skills. I even entered Forex trading and lost over ₦400,000 trying to make money quickly.</p>
+        <p class="body-text">I failed. Again. And again. But every failure taught me something.</p>
+        <p class="body-text">Eventually… I discovered something that completely changed my life. Not gambling. A real digital business model built around skills and value.</p>
+        <p class="body-text">That discovery changed everything. It gave me financial confidence. It helped me build a business. It allowed me to create multiple streams of income. Most importantly — it showed me that your background doesn't determine your future. Your decisions do. And it made me my first ₦1M in 2024.</p>
+      </div>
+
+      <div class="proof-row reveal">
+        <div class="proof-item"><img src="assets/transaction.jpg" alt="Bank credit alert — ₦1,450,000"></div>
+        <div class="proof-item"><img src="assets/groupmembers.jpg" alt="Knowledge to Income community — 334 members"></div>
+      </div>
+
+      <div class="reveal">
+        <p class="body-text">It was like a dream come true. But you know what truly makes my heart swell with pride? It's the fact that I've been able to help over <b>400 </b> people learn about this same unique business model — and many of them now make six to seven figures every month.</p>
+        <p class="body-text">It's incredible to see how their lives have changed. And I am 100% sure that your life will change too, if you take action today.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODEL EXPLANATION -->
+  <section class="model">
+    <div class="wrap">
+      <span class="eyebrow reveal">THE QUESTION ON YOUR MIND</span>
+      <h2 class="reveal" style="margin-top:14px;">What exactly is this business model?</h2>
+      <div class="reveal">
+        <p class="body-text">This business model is all about turning what you already know into income. Most people think they need to invent something new before they can make money online. That's not true.</p>
+        <p class="body-text">You simply need to package what you already know — or learn a valuable skill — and sell it to people who need it.</p>
+      </div>
+
+      <ul class="skill-examples reveal">
+        <li><i data-lucide="cake"></i>Good at baking? Sell a recipe guide.</li>
+        <li><i data-lucide="pen-tool"></i>Good at design? Sell services or teach it.</li>
+        <li><i data-lucide="scissors"></i>Know how to braid hair? Package it.</li>
+        <li><i data-lucide="line-chart"></i>Trade Forex? Turn it into a course.</li>
+        <li><i data-lucide="clapperboard"></i>Edit videos? Offer it as a skill.</li>
+        <li><i data-lucide="layout-template"></i>Good with Canva? People will pay for it.</li>
+      </ul>
+
+      <div class="reveal">
+        <p class="body-text">People pay every day to learn what someone else already knows. The problem is that most people don't know how to package their knowledge, position it, and sell it.</p>
+        <p class="body-text">That's exactly why I created the <strong>Knowledge to Income Accelerator (KIA)</strong>. Inside this program, I'll show you — from the ground up — how to discover a profitable skill or knowledge, package it into a digital product or service, attract the right audience, and start earning from it, even if you're starting with nothing but your smartphone.</p>
+        <p class="pull">You don't need to be famous. You don't need thousands of followers. You don't need to be an expert. You just need the right system.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS 1 -->
+  <section class="t-section">
+    <div class="wrap">
+      <div class="t-head reveal">
+        <span class="eyebrow">PROOF THIS WORKS</span>
+        <h2>Real students. Real results.</h2>
+      </div>
+      <div class="t-grid reveal">
+        <div class="t-item" data-full="assets/t1.jpg"><img src="assets/t1.jpg" alt="Student testimonial" loading="lazy"></div>
+        <div class="t-item" data-full="assets/t2.jpg"><img src="assets/t2.jpg" alt="Student testimonial" loading="lazy"></div>
+        <div class="t-item" data-full="assets/t3.jpg"><img src="assets/t3.jpg" alt="Student testimonial" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENT -->
+  <section class="achieve">
+    <div class="wrap">
+      <div class="achieve-photo reveal"><img src="assets/appledevice.jpg" alt="A personal upgrade from the business — new phone"></div>
+      <div class="achieve-copy reveal">
+        <span class="eyebrow">PERSONAL WIN</span>
+        <h2>I also got a second phone as an upgrade.</h2>
+        <p class="body-text">The value of the KAI community alone is worth paying ₦150k monthly — because every day, students inside the community are making daily income. But I'm not going to let you pay that.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE COMMUNITY -->
+  <section class="free">
+    <div class="wrap">
+      <span class="eyebrow reveal">A CRAZY OFFER</span>
+      <h2 class="reveal">Free access into the KIA mentorship community.</h2>
+      <div class="reveal">
+        <p class="body-text" style="margin:0 auto;">Yes, you heard me right. I'll give you free access into the KIA mentorship community, so you can start enjoying the financial freedom from the information shared inside it. But only if you meet one criteria.</p>
+      </div>
+
+      <div class="criteria-card reveal">
+        <img src="assets/kainote.jpg" alt="Knowledge to Income Acceleration course">
+        <p class="req"><i data-lucide="key-round"></i>You just need the KAI course.</p>
+      </div>
+      <div class="btn-wrap reveal">
+        <a href="#pricing" class="btn">Get the course, join free <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO IS THIS FOR -->
+  <section class="who">
+    <div class="wrap">
+      <span class="eyebrow reveal">IS THIS FOR YOU?</span>
+      <h2 class="reveal">Who this course was built for.</h2>
+      <ul class="who-grid reveal">
+        <li><i data-lucide="sprout"></i>Complete beginners</li>
+        <li><i data-lucide="graduation-cap"></i>Students</li>
+        <li><i data-lucide="briefcase"></i>9-to-5 workers</li>
+        <li><i data-lucide="home"></i>Stay-at-home parents</li>
+        <li><i data-lucide="store"></i>Business owners</li>
+        <li><i data-lucide="repeat"></i>Anyone tired of one income source</li>
+      </ul>
+
+      <div class="reveal">
+        <p class="body-text">Now, let me be honest — this is not a "get rich overnight" program. Your life won't magically change just because you bought the course. You have to learn. You have to apply what you learn. And you have to stay consistent.</p>
+        <p class="body-text">If you're willing to put in the work, I'll show you the exact roadmap that has helped me and many of my students build an online income. The best part? You don't need to create your own product if you don't want to. You don't need thousands of followers. You don't need expensive equipment. You don't need to be an expert. You don't even need years of experience.</p>
+      </div>
+
+      <div class="req-row reveal">
+        <span class="req-pill"><i data-lucide="smartphone"></i>A smartphone</span>
+        <span class="req-pill"><i data-lucide="wifi"></i>Internet access</span>
+        <span class="req-pill"><i data-lucide="flag"></i>Willingness to take action</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRICULUM -->
+<section class="curriculum" id="curriculum">
+  <div class="wrap-wide">
+
+    <div class="head reveal">
+      <span class="eyebrow">THE ROADMAP</span>
+      <h2>Eight modules. One complete blueprint.</h2>
+    </div>
+
+    <!-- Module 1 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">01</span>
+        <img src="assets/module1.jpg" alt="Mindset & Wealth Foundation" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 1</span>
+        <h3>The Power of Mindset & Wealth Foundation</h3>
+        <p>
+          Before learning business strategies, you'll first develop the mindset
+          that successful entrepreneurs share. This module removes limiting
+          beliefs, builds financial discipline, and prepares you to think like a
+          business owner rather than an employee.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Break limiting beliefs about money and success.</li>
+          <li><i data-lucide="check"></i>Understand why most hardworking people remain broke.</li>
+          <li><i data-lucide="check"></i>Develop entrepreneurial thinking and long-term vision.</li>
+          <li><i data-lucide="check"></i>Build habits that create wealth consistently.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 2 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">02</span>
+        <img src="assets/module2.jpg" alt="Profitable Knowledge" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 2</span>
+        <h3>Discovering Your Profitable Knowledge</h3>
+        <p>
+          Everyone possesses valuable knowledge or skills. In this module you'll
+          discover exactly what people are willing to pay for and position
+          yourself in a profitable market.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Identify skills people will gladly pay for.</li>
+          <li><i data-lucide="check"></i>Choose a profitable niche with demand.</li>
+          <li><i data-lucide="check"></i>Research your ideal audience.</li>
+          <li><i data-lucide="check"></i>Validate your idea before investing time and money.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 3 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">03</span>
+        <img src="assets/module3.jpg" alt="Digital Product Creation" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 3</span>
+        <h3>Create Your Digital Product</h3>
+        <p>
+          Learn how to package your knowledge into a product people genuinely
+          want to buy and build an offer that creates income repeatedly.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Create eBooks, courses, templates or coaching programs.</li>
+          <li><i data-lucide="check"></i>Package your offer professionally.</li>
+          <li><i data-lucide="check"></i>Price your product confidently.</li>
+          <li><i data-lucide="check"></i>Set up online payment systems.</li>
+          <li><i data-lucide="check"></i>Create irresistible offers that increase conversions.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 4 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">04</span>
+        <img src="assets/module4.jpg" alt="Branding & Selling" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 4</span>
+        <h3>Branding, Content & Selling</h3>
+        <p>
+          Learn how to position yourself as an authority, create content that
+          attracts buyers naturally, and sell without sounding desperate.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Build a trustworthy personal brand.</li>
+          <li><i data-lucide="check"></i>Create engaging content consistently.</li>
+          <li><i data-lucide="check"></i>Write high-converting sales copy.</li>
+          <li><i data-lucide="check"></i>Master storytelling that sells.</li>
+          <li><i data-lucide="check"></i>Close more sales confidently.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 5 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">05</span>
+        <img src="assets/module5.jpg" alt="Advertising Masterclass" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 5</span>
+        <h3>Facebook & TikTok Ads Masterclass</h3>
+        <p>
+          Learn how to generate customers consistently using paid advertising
+          instead of relying only on organic reach.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Create profitable Facebook & TikTok campaigns.</li>
+          <li><i data-lucide="check"></i>Generate high-quality leads.</li>
+          <li><i data-lucide="check"></i>Build landing pages that convert.</li>
+          <li><i data-lucide="check"></i>Install Pixels and track conversions.</li>
+          <li><i data-lucide="check"></i>Scale profitable ads while reducing costs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 6 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">06</span>
+        <img src="assets/module6.jpg" alt="Graphic Design" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 6</span>
+        <h3>Graphic Design Essentials</h3>
+        <p>
+          Learn practical design skills that make your business look
+          professional without hiring expensive designers.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Master Canva from beginner to advanced.</li>
+          <li><i data-lucide="check"></i>Create professional social media graphics.</li>
+          <li><i data-lucide="check"></i>Design flyers, banners and marketing materials.</li>
+          <li><i data-lucide="check"></i>Create stunning eBook covers and branding assets.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 7 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">07</span>
+        <img src="assets/module7.jpg" alt="Video Editing" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 7</span>
+        <h3>Video Editing for Business Growth</h3>
+        <p>
+          Learn to create professional videos that capture attention, build
+          trust, and convert viewers into paying customers.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Edit videos using CapCut professionally.</li>
+          <li><i data-lucide="check"></i>Create captions, transitions and cinematic effects.</li>
+          <li><i data-lucide="check"></i>Master viral hooks and retention techniques.</li>
+          <li><i data-lucide="check"></i>Create promotional videos that increase sales.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Module 8 -->
+    <div class="module-row reveal">
+      <div class="module-visual">
+        <span class="num">08</span>
+        <img src="assets/module8.jpg" alt="Launch & Scale" class="module-img">
+      </div>
+
+      <div class="module-copy">
+        <span class="m-eyebrow">Module 8</span>
+        <h3>Launch, Scale & Build Long-Term Wealth</h3>
+        <p>
+          Bring everything together, launch confidently, increase your sales,
+          automate your business, and build multiple income streams that grow
+          over time.
+        </p>
+
+        <ul>
+          <li><i data-lucide="check"></i>Launch your business successfully.</li>
+          <li><i data-lucide="check"></i>Create demand before your launch.</li>
+          <li><i data-lucide="check"></i>Increase conversions using proven strategies.</li>
+          <li><i data-lucide="check"></i>Automate and streamline your business.</li>
+          <li><i data-lucide="check"></i>Scale into multiple income streams and build a lasting brand.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="btn-wrap reveal">
+      <a href="#pricing" class="btn">
+        I Want This Roadmap
+        <i data-lucide="arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+  <!-- BONUSES -->
+  <section class="bonuses" id="bonuses">
+    <div class="wrap-wide">
+      <div class="head reveal">
+        <span class="eyebrow">JOIN TODAY AND ALSO GET</span>
+        <h2>Exclusive bonuses</h2>
+        <span class="worth">Worth over ₦250,000</span>
+      </div>
+
+      <div class="bonus-grid reveal">
+        <div class="bonus-card">
+          <span class="ic"><i data-lucide="calendar-days"></i></span>
+          <h3>90-Day Marketing Content Calendar</h3>
+          <p>Never run out of content ideas again. A ready-to-use 90-day plan packed with ideas, captions, and strategies to consistently attract customers — whatever you're selling.</p>
+        </div>
+        <div class="bonus-card">
+          <span class="ic"><i data-lucide="layout-template"></i></span>
+          <h3>Landing Page &amp; Sales Page Masterclass</h3>
+          <p>Learn how to create professional landing pages and sales pages that capture leads, build trust, and convert visitors — even if you've never built one before.</p>
+        </div>
+        <div class="bonus-card">
+          <span class="ic"><i data-lucide="sparkles"></i></span>
+          <h3>AI Content &amp; Video Creation Masterclass</h3>
+          <p>Work smarter, not harder.</p>
+          <ul>
+            <li><i data-lucide="check"></i>Create marketing videos in minutes</li>
+            <li><i data-lucide="check"></i>Generate captivating sales headlines</li>
+            <li><i data-lucide="check"></i>Scripts, captions &amp; promotional material, faster</li>
+          </ul>
+        </div>
+        <div class="bonus-card">
+          <span class="ic"><i data-lucide="message-circle"></i></span>
+          <h3>WhatsApp Business Automation</h3>
+          <p>Respond to customers even while you're asleep.</p>
+          <ul>
+            <li><i data-lucide="check"></i>Welcome new customers automatically</li>
+            <li><i data-lucide="check"></i>Answer common questions &amp; deliver products instantly</li>
+          </ul>
+        </div>
+        <div class="bonus-card">
+          <span class="ic"><i data-lucide="users"></i></span>
+          <h3>1,000+ Free Marketing Communities</h3>
+          <p>A curated list of 1,000+ WhatsApp and Facebook groups filled with potential customers, plus proven strategies to promote without spamming.</p>
+        </div>
+        <div class="bonus-card">
+          <span class="ic"><i data-lucide="gem"></i></span>
+          <h3>My Personal Resource Vault</h3>
+          <p>Canva templates, sales page templates, copywriting formulas, content prompts, business checklists, launch templates, and the apps &amp; sites I personally use to run my business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY DIFFERENT -->
+  <section class="different">
+    <div class="wrap reveal">
+      <span class="eyebrow">WHY KIA IS DIFFERENT</span>
+      <h2>Most courses teach you one skill. KIA teaches the entire process.</h2>
+      <ul class="diff-list">
+        <li><i data-lucide="check"></i>Discover a profitable skill or knowledge</li>
+        <li><i data-lucide="check"></i>Turn it into a product or service</li>
+        <li><i data-lucide="check"></i>Build your brand</li>
+        <li><i data-lucide="check"></i>Create content that attracts buyers</li>
+        <li><i data-lucide="check"></i>Generate leads with Facebook &amp; TikTok ads</li>
+        <li><i data-lucide="check"></i>Design professional graphics</li>
+        <li><i data-lucide="check"></i>Edit engaging videos</li>
+        <li><i data-lucide="check"></i>Launch confidently</li>
+        <li><i data-lucide="check"></i>Scale into a sustainable online business</li>
+      </ul>
+      <p class="tag">This isn't just another online course — it's a complete blueprint for turning what you know into income.</p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <span class="eyebrow reveal">THE INVESTMENT</span>
+      <h2 class="reveal">How much is the KAI course?</h2>
+      <p class="head-p reveal">Before we get to the number, consider what's on the other side of it: daily income on demand, freedom from one paycheck, the ability to handle an emergency without borrowing — and the confidence that comes from having a system that works.</p>
+
+      <div class="reveal">
+        <p class="body-text" style="margin:0 auto;">If I asked you to pay ₦100,000 for everything on this page, it would be worth it — the KAI community alone is worth more than that. But I won't ask for that. I won't even ask for half.</p>
+        <p class="body-text" style="margin:16px auto 0;">I'm a Nigerian too, and I understand what the economy has done to us. So even ₦40,000 would be on the high side.</p>
+      </div>
+
+      <div class="price-ladder reveal">
+        <div class="row"><span>Full value</span><s>₦100,000</s></div>
+        <div class="row"><span>Still worth it</span><s>₦75,000</s></div>
+        <div class="row"><span>Even this is fair</span><s>₦50,000</s></div>
+        <div class="row"><span>Regular price</span><s>₦30,000</s></div>
+        <div class="row final">
+          <span class="label">Today only</span>
+          <span class="amount"><span>₦</span>15,000</span>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <p class="body-text" style="margin:20px auto 0;">And you have to be fast — this price is only available for a limited period.</p>
+      </div>
+
+      <div class="btn-wrap reveal">
+        <a href="#" class="btn">Give me access! <i data-lucide="arrow-right"></i></a>
+        <span class="note">Remember: the decision to invest in yourself is the most valuable one you can make.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHEAP -->
+  <section class="why-cheap">
+    <div class="wrap reveal">
+      <span class="eyebrow" style="display:block;text-align:center;margin-bottom:14px;">A HONEST NOTE</span>
+      <h2>Why is it so cheap?</h2>
+      <p class="body-text" style="margin:0 auto;">Not because it isn't worth it. I made it this price for two reasons. First — I want to help you succeed in making money online, not just you, but everyone serious about building daily income.</p>
+      <p class="body-text" style="margin:14px auto 0;">Second, a more selfish reason: I made it affordable so you can actually get it, implement what I teach, and start making consistent income. And I know you'll come back to share your testimony with me.</p>
+    </div>
+  </section>
+
+  <!-- DECISION -->
+  <section class="decision">
+    <div class="wrap">
+      <h2 class="reveal">So, what's it gonna be?</h2>
+      <div class="decision-grid reveal">
+        <div class="decision-card stay">
+          <h3>Stay where you are</h3>
+          <ul>
+            <li><i data-lucide="circle-slash"></i>Keep complaining about the economy</li>
+            <li><i data-lucide="circle-slash"></i>Keep asking family members for money</li>
+            <li><i data-lucide="circle-slash"></i>Keep wishing things get better, without doing the work</li>
+          </ul>
+        </div>
+        <div class="decision-card go">
+          <h3>Take control today</h3>
+          <ul>
+            <li><i data-lucide="check-circle-2"></i>Meet your basic needs and handle the unexpected</li>
+            <li><i data-lucide="check-circle-2"></i>Make choices without financial constraints</li>
+            <li><i data-lucide="check-circle-2"></i>Provide for yourself and the people you love</li>
+            <li><i data-lucide="check-circle-2"></i>Live the life you actually dream of</li>
+          </ul>
+        </div>
+      </div>
+      <div class="btn-wrap reveal">
+        <a href="#pricing" class="btn">Get the KAI course <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL TESTIMONIALS -->
+  <section class="final-t">
+    <div class="wrap-wide">
+      <div class="head reveal">
+        <span class="eyebrow">MORE PROOF</span>
+        <h2>Their results, in their own words.</h2>
+      </div>
+
+      <div class="quote-card reveal">
+        <p>"It was like a dream come true."</p>
+        <span>— Ghitie Smart</span>
+      </div>
+
+      <div class="t-grid reveal">
+        <div class="t-item" data-full="assets/finaltestimonial2.jpg"><img src="assets/finaltestimonial2.jpg" alt="Student earnings testimonial" loading="lazy"></div>
+        <div class="t-item" data-full="assets/finaltestimonial3.jpg"><img src="assets/finaltestimonial3.jpg" alt="Student earnings testimonial" loading="lazy"></div>
+        <div class="t-item" data-full="assets/finaltestimonial4.jpg"><img src="assets/finaltestimonial4.jpg" alt="Student earnings testimonial" loading="lazy"></div>
+        <div class="t-item" data-full="assets/finsltetimonail1.jpg"><img src="assets/finsltetimonail1.jpg" alt="Student earnings testimonial" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="wrap reveal">
+      <span class="eyebrow">YOUR TURN NOW</span>
+      <h2>Your journey to daily income starts here.</h2>
+      <p>The decision to invest in yourself is the most valuable decision you can make. Click below and let's begin.</p>
+      <div class="btn-wrap">
+        <a href="#" class="btn">Give me access — ₦15,000 <i data-lucide="arrow-right"></i></a>
+        <span class="note">Limited-time price. Instant access.</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <a href="#top" class="logo"><span class="mark"></span>KIA</a>
+  <p>Knowledge to Income Accelerator — a complete blueprint for turning what you know into daily income.</p>
+  <p>© 2026 KIA · Coach Gift. All rights reserved.</p>
+</footer>
+
+<!-- IMAGE MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <button class="modal-close" id="modalClose" aria-label="Close"><i data-lucide="x"></i></button>
+  <img src="" alt="Enlarged testimonial" id="modalImg">
+</div>
+
+<style>
+  .modal-overlay{
+    position:fixed;inset:0;z-index:1000;
+    background:rgba(36,29,19,.85);
+    backdrop-filter:blur(6px);
+    display:flex;align-items:center;justify-content:center;
+    padding:40px 20px;
+    opacity:0;visibility:hidden;
+    transition:opacity .3s ease, visibility .3s ease;
+  }
+  .modal-overlay.open{opacity:1;visibility:visible;}
+  .modal-overlay img{
+    max-height:88vh;max-width:min(92vw,520px);
+    border-radius:14px;
+    box-shadow:0 30px 70px -20px rgba(0,0,0,.5);
+  }
+  .modal-close{
+    position:absolute;top:24px;right:26px;
+    width:42px;height:42px;border-radius:50%;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    cursor:pointer;
+  }
+  .modal-close:hover{background:rgba(255,255,255,.2);}
+</style>
+
+<script src="script.js"></script>
+
+</body>
+</html>
