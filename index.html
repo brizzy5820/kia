@@ -64,6 +64,7 @@
   .wrap-wide{max-width:1080px;margin:0 auto;padding:0 26px;}
 
   section{position:relative;padding:88px 0;}
+  #testimonials{scroll-margin-top:80px;}
   @media(max-width:720px){section{padding:60px 0;}}
 
   p.body-text{
@@ -100,20 +101,26 @@
   }
   header.scrolled{border-bottom-color:var(--line);}
   nav{max-width:1080px;margin:0 auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;}
-  .logo{font-family:'Fraunces',serif;font-weight:600;font-size:20px;color:var(--gold-900);display:flex;align-items:center;gap:8px;}
-  .logo .mark{width:9px;height:9px;border-radius:50%;background:var(--gold-600);}
+  .logo{display:flex;align-items:center;}
+  .logo img{display:block;width:104px;height:48px;object-fit:contain;}
   .nav-links{display:flex;gap:30px;align-items:center;font-size:14px;font-weight:600;color:var(--muted);}
   .nav-links a:hover{color:var(--gold-700);}
-  .nav-cta{background:var(--gold-800);color:#fff!important;padding:10px 20px;border-radius:100px;font-size:13px;font-weight:700;transition:background .2s ease;}
-  .nav-cta:hover{background:var(--gold-700);}
+  .nav-cta{background:var(--gold-800);color:#fff!important;padding:10px 20px;border-radius:100px;font-size:13px;font-weight:700;transition:background .2s ease,transform .2s ease,box-shadow .2s ease;}
+  .nav-actions{display:flex;align-items:center;gap:12px;}
+  .nav-testimonials{display:inline-flex;align-items:center;min-height:40px;color:var(--gold-800);font-size:13px;font-weight:700;white-space:nowrap;}
   .nav-toggle{display:none;background:none;border:none;color:var(--gold-900);}
   @media(max-width:800px){
-    .nav-links{position:fixed;top:60px;left:0;right:0;background:var(--white);flex-direction:column;padding:20px 26px 26px;gap:18px;border-bottom:1px solid var(--line);transform:translateY(-140%);transition:transform .3s ease;}
+    .nav-links{position:fixed;top:80px;left:0;right:0;background:var(--white);flex-direction:column;padding:20px 26px 26px;gap:18px;border-bottom:1px solid var(--line);transform:translateY(-140%);transition:transform .3s ease;}
     .nav-links.open{transform:translateY(0);}
-    .nav-toggle{display:block;}
+    .nav-actions{margin-left:auto;}
+    .nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;cursor:pointer;}
   }
 
   /* ================= BUTTON ================= */
+  @keyframes action-button-float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-5px);}
+  }
   .btn{
     display:inline-flex;align-items:center;gap:9px;
     background:var(--gold-700);
@@ -123,14 +130,25 @@
     font-weight:700;
     font-size:15px;
     border:none;cursor:pointer;
-    transition:background .2s ease, box-shadow .2s ease;
+    transition:background .2s ease, box-shadow .2s ease, transform .2s ease;
     box-shadow:0 10px 26px -12px rgba(107,81,25,.45);
+    animation:action-button-float 2.8s ease-in-out infinite;
+  }
+  .btn:hover,.btn:focus-visible,.nav-cta:hover,.nav-cta:focus-visible{
+    animation:none;
+    transform:translateY(0);
+    box-shadow:0 14px 30px -12px rgba(107,81,25,.5);
   }
   .btn:hover{background:var(--gold-800);}
+  .nav-cta:hover{background:var(--gold-700);}
+  .nav-cta{animation:action-button-float 2.8s ease-in-out infinite;}
   .btn svg{width:16px;height:16px;}
   .btn-block{width:100%;justify-content:center;}
   .btn-wrap{margin-top:26px;text-align:center;}
   .btn-wrap .note{display:block;margin-top:12px;font-size:12.5px;color:var(--muted-2);}
+  @media(prefers-reduced-motion:reduce){
+    .btn,.nav-cta{animation:none;transition:none;transform:none;}
+  }
 
   /* ================= HERO ================= */
  .hero{
@@ -680,14 +698,17 @@
 
 <header id="siteHeader">
   <nav>
-    <a href="#top" class="logo"><span class="mark"></span>KIA</a>
+    <a href="#top" class="logo"><img src="assets/logo-transparent.png" alt="Knowledge to Income Accelerator"></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#curriculum">Curriculum</a></li>
       <li><a href="#bonuses">Bonuses</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="https://app.earnerspay.com/checkout?p=epr-455068" class="nav-cta">Get Access</a></li>
     </ul>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i data-lucide="menu"></i></button>
+    <div class="nav-actions">
+      <a href="#testimonials" class="nav-testimonials">Testimonials</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><i data-lucide="menu"></i></button>
+    </div>
   </nav>
 </header>
 
@@ -828,7 +849,7 @@
   </section>
 
   <!-- TESTIMONIALS 1 -->
-  <section class="t-section">
+  <section class="t-section" id="testimonials">
     <div class="wrap">
       <div class="t-head reveal">
         <span class="eyebrow">PROOF THIS WORKS</span>
@@ -839,6 +860,11 @@
         <div class="t-item" data-full="assets/t1.jpg"><img src="assets/t1.jpg" alt="Student testimonial" loading="lazy"></div>
         <div class="t-item" data-full="assets/t2.jpg"><img src="assets/t2.jpg" alt="Student testimonial" loading="lazy"></div>
         <div class="t-item" data-full="assets/t3.jpg"><img src="assets/t3.jpg" alt="Student testimonial" loading="lazy"></div>
+        <div class="t-item" data-full="assets/23E1997A-E558-40D5-94EE-61A4B2D866EC.png"><img src="assets/23E1997A-E558-40D5-94EE-61A4B2D866EC.png" alt="Student celebrating a new phone after joining KIA" loading="lazy"></div>
+        <div class="t-item" data-full="assets/photo_5852774036620906809_y.jpg"><img src="assets/photo_5852774036620906809_y.jpg" alt="Student sharing sales dashboard results" loading="lazy"></div>
+        <div class="t-item" data-full="assets/photo_5852774036620906810_y.jpg"><img src="assets/photo_5852774036620906810_y.jpg" alt="Student affiliate earnings dashboard" loading="lazy"></div>
+        <div class="t-item" data-full="assets/photo_5852774036620906812_y.jpg"><img src="assets/photo_5852774036620906812_y.jpg" alt="Student testimonial about packaging and selling skills" loading="lazy"></div>
+        <div class="t-item" data-full="assets/photo_5852774036620906813_y.jpg"><img src="assets/photo_5852774036620906813_y.jpg" alt="Student thanking the instructor while completing lessons" loading="lazy"></div>
       </div>
     </div>
   </section>
